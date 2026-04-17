@@ -1,5 +1,12 @@
 # 📊 Analyse E-commerce & Dashboard Interactif
 
+## 🌐 Dashboard en ligne  
+
+👉 Accéder au dashboard :  
+https://ecommerce-data-analysis-dashboard-gygovybhyulknps8xumv3m.streamlit.app/
+
+--- 
+
 ## 🎯 Objectif  
 Réaliser une analyse complète des données de ventes d’un e-commerce afin d’identifier des leviers de croissance et d’optimisation.
 
